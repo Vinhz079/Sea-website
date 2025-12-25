@@ -1,0 +1,48 @@
+{
+  "name": "sea-website",
+  "version": "1.0.0",
+  "description": "An immersive, educational landing page about the ocean",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [
+    "ocean",
+    "conservation",
+    "marine",
+    "environment"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "@react-three/drei": "^9.114.0",
+    "@react-three/fiber": "^8.18.0",
+    "@types/node": "^20.19.27",
+    "@types/react": "^18.3.27",
+    "autoprefixer": "^10.4.23",
+    "clsx": "^2.1.1",
+    "framer-motion": "^10.18.0",
+    "gsap": "^3.14.2",
+    "lucide-react": "^0.294.0",
+    "next": "^14.2.35",
+    "postcss": "^8.5.6",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.69.0",
+    "tailwind-merge": "^3.4.0",
+    "tailwindcss": "^3.4.19",
+    "three": "^0.169.0",
+    "typescript": "^5.9.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2",
+    "eslint-config-next": "^16.1.1",
+    "prettier": "^3.7.4"
+  }
+}
