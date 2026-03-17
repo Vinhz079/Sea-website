@@ -39,7 +39,7 @@ export default function Hero({ videoUrl, imageUrl, depthMapUrl, className }: Her
     <section
       id={SECTION_IDS.hero}
       className={cn(
-        'relative min-h-screen flex items-center justify-center overflow-hidden',
+        'relative min-h-screen flex items-center justify-center overflow-hidden section',
         className
       )}
     >
